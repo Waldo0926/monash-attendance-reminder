@@ -1,5 +1,8 @@
 # 更新日志
 
+## 文档整理（2026-12-14）
+将 `README.md` 与 `README.zh-CN.md` 从 16 个重叠章节合并整理为 8 个中英文严格对齐的核心章节（保留全部截图、CloudFront/OCR 限制说明、本地测试命令与非自动签到许可约定），并将重复的操作细节统一指向 `docs.secureview.tech/zh-cn/attendance/`。
+
 ## v1.3.52
 重新提交 Chrome 应用商店。去掉了 `tabs` 权限：后台标签页用 `chrome.tabs.create` 打开，这个不需要权限；扩展只读 Attendance、Moodle、Ed 和 Gmail 标签页的网址和标题，已有的网站权限就能看到。在 Chromium 里装上扩展核对过，`chrome.tabs.query` 照样能拿到打开着的 Ed 帖子网址，其他网站仍然看不到，所以安装时 Chrome 不再提示“读取浏览记录”。新增 `scripts/build-store-zip.sh` 打包商店 zip，包里有 CDN 地址、内置 Tesseract 文件里有任何网址、页面加载外部脚本或样式、代码远程 import、用 `eval` 或 `new Function`、CSP 放行外部来源，任一项都会报错并且不生成 zip。CI 每个 PR 都跑这个脚本，以前只在 main 上查。OCR 也完整跑了一遍并记录所有非扩展请求：从测试图里读出 “Workshop 02 GU2ZP” 和 “Tutorial 16 ST8CT”，没有发出任何网络请求。`store/LISTING.md` 更新了权限说明、远程代码一栏和测试说明。
 
