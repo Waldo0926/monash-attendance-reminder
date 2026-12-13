@@ -1,5 +1,8 @@
 # Changelog
 
+## Docs update (2026-12-14)
+Consolidated `README.md` and `README.zh-CN.md` from 16 overlapping headings into 8 aligned sections (preserving screenshots, CloudFront/OCR limitations, development commands, and usage restrictions) while linking to `docs.secureview.tech/attendance/`.
+
 ## v1.3.52
 Chrome Web Store resubmission. The `tabs` permission is gone: background tabs are opened with `chrome.tabs.create`, which needs no permission, and the host permissions already show the URL and title of Attendance, Moodle, Ed and Gmail tabs, which is all the extension reads. Checked in Chromium with the extension loaded: `chrome.tabs.query` still returns the URL of an open Ed thread and still hides other sites, so Chrome no longer warns that the extension can read browsing history. `scripts/build-store-zip.sh` builds the store zip and refuses to write it if the package has a CDN host, a URL inside the bundled Tesseract files, a remote script or stylesheet, a remote import, `eval` or `new Function`, or a remote origin in the CSP. CI now runs it on every pull request instead of only on main. OCR was checked end to end with every non-extension request logged: it read "Workshop 02 GU2ZP" and "Tutorial 16 ST8CT" from a test image and made no network request. `store/LISTING.md` has the updated permission table, remote-code answer and test instructions.
 
