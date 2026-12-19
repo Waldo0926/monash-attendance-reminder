@@ -4,12 +4,12 @@
 [![技术](https://img.shields.io/badge/%E6%8A%80%E6%9C%AF-JavaScript-7c3aed?style=for-the-badge)](#)
 [![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows_%7C_macOS_%7C_Linux-16a34a?style=for-the-badge)](#功能)
 [![许可证](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-%E4%BF%9D%E7%95%99%E6%89%80%E6%9C%89%E6%9D%83%E5%88%A9-dc2626?style=for-the-badge)](#免责声明与许可)
-[![文档](https://img.shields.io/badge/%E6%96%87%E6%A1%A3-docs.secureview.tech-1e5eff?style=for-the-badge)](https://docs.secureview.tech/zh-cn/attendance/)
+[![文档](https://img.shields.io/badge/%E6%96%87%E6%A1%A3-docs.sxwen.com-1e5eff?style=for-the-badge)](https://docs.sxwen.com/zh-cn/attendance/)
 [![Chrome 应用商店](https://img.shields.io/badge/Chrome_%E5%BA%94%E7%94%A8%E5%95%86%E5%BA%97-%E6%B7%BB%E5%8A%A0%E8%87%B3_Chrome-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/monash-attendance-helper/mnbkcmgkjmfngcifndchaidndhdfafcd?hl=zh-CN)
 
 [English](README.md) | **简体中文**
 
-> 当前扩展版本：**v1.3.52**。完整更新日志见 [CHANGELOG.zh-CN.md](CHANGELOG.zh-CN.md)，图文安装教程见 [docs.secureview.tech/zh-cn/attendance](https://docs.secureview.tech/zh-cn/attendance/)。
+> 当前扩展版本：**v1.3.52**。完整更新日志见 [CHANGELOG.zh-CN.md](CHANGELOG.zh-CN.md)，图文安装教程见 [docs.sxwen.com/zh-cn/attendance](https://docs.sxwen.com/zh-cn/attendance/)。
 
 一个注重隐私的 Chrome 扩展，帮助 Monash 学生自动发现近期考勤活动，从 Gmail、Ed Discussion 和 Moodle 中寻找对应签到码并在同一页面核对，只在学生主动勾选出勤声明后才提交。默认模式**无需手动录入课表**。
 
@@ -52,7 +52,7 @@ Gmail ──► Ed Discussion ──► Moodle（查码 + 内存解压 .docx / �
 
 ## Chrome 安装方法（Windows / macOS / Linux）
 
-带截图的完整教程见 [docs.secureview.tech/zh-cn/attendance](https://docs.secureview.tech/zh-cn/attendance/)。
+带截图的完整教程见 [docs.sxwen.com/zh-cn/attendance](https://docs.sxwen.com/zh-cn/attendance/)。
 
 ### 从 Chrome 应用商店安装（推荐）
 
@@ -64,7 +64,7 @@ Gmail ──► Ed Discussion ──► Moodle（查码 + 内存解压 .docx / �
 
 适合在商店过审前体验最新构建（注意不要在同一 Profile 同时保留商店版和本地版，以免重复提醒）：
 
-1. 下载 [monash-attendance-helper.zip](https://docs.secureview.tech/downloads/monash-attendance-helper.zip)（或下载/克隆本仓库）并解压。
+1. 下载 [monash-attendance-helper.zip](https://docs.sxwen.com/downloads/monash-attendance-helper.zip)（或下载/克隆本仓库）并解压。
 2. 打开 `chrome://extensions`，打开右上角 **开发者模式**，点击 **加载已解压的扩展程序** 并选择解压目录内的 **`extension`** 子文件夹。
 3. 后续拉取更新后，在 `chrome://extensions` 点击重新加载，确保版本号与 `extension/manifest.json` 一致。
 
