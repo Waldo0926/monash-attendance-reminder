@@ -4,12 +4,12 @@
 [![Tech](https://img.shields.io/badge/Tech-JavaScript-7c3aed?style=for-the-badge)](#)
 [![Platform](https://img.shields.io/badge/Platform-Windows_%7C_macOS_%7C_Linux-16a34a?style=for-the-badge)](#features)
 [![License](https://img.shields.io/badge/License-All_Rights_Reserved-dc2626?style=for-the-badge)](#disclaimer-and-license)
-[![Docs](https://img.shields.io/badge/Docs-docs.secureview.tech-1e5eff?style=for-the-badge)](https://docs.secureview.tech/attendance/)
+[![Docs](https://img.shields.io/badge/Docs-docs.sxwen.com-1e5eff?style=for-the-badge)](https://docs.sxwen.com/attendance/)
 [![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Add_to_Chrome-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/monash-attendance-helper/mnbkcmgkjmfngcifndchaidndhdfafcd)
 
 **English** | [简体中文](README.zh-CN.md)
 
-> Current extension build: **v1.3.52**. Version history: [CHANGELOG.md](CHANGELOG.md). Illustrated setup guide: [docs.secureview.tech/attendance](https://docs.secureview.tech/attendance/).
+> Current extension build: **v1.3.52**. Version history: [CHANGELOG.md](CHANGELOG.md). Illustrated setup guide: [docs.sxwen.com/attendance](https://docs.sxwen.com/attendance/).
 
 A privacy-focused Chrome extension that helps Monash students discover recent attendance activities, locate matching codes across Gmail, Ed Discussion, and Moodle, review everything on one confirmation page, and submit only after explicit student confirmation. Default mode requires **no manual timetable**.
 
@@ -52,7 +52,7 @@ For unresolved classes, the extension navigates from `My units` into relevant un
 
 ## Install in Chrome (Windows / macOS / Linux)
 
-Step-by-step screenshots live at [docs.secureview.tech/attendance](https://docs.secureview.tech/attendance/).
+Step-by-step screenshots live at [docs.sxwen.com/attendance](https://docs.sxwen.com/attendance/).
 
 ### From the Chrome Web Store (recommended)
 
@@ -64,7 +64,7 @@ Step-by-step screenshots live at [docs.secureview.tech/attendance](https://docs.
 
 Use this to test pre-release changes without keeping both copies installed in one profile:
 
-1. Download [monash-attendance-helper.zip](https://docs.secureview.tech/downloads/monash-attendance-helper.zip) (or download/clone this repository) and unzip it.
+1. Download [monash-attendance-helper.zip](https://docs.sxwen.com/downloads/monash-attendance-helper.zip) (or download/clone this repository) and unzip it.
 2. Open `chrome://extensions`, enable **Developer mode**, click **Load unpacked**, and select the **`extension`** subfolder inside the extracted directory.
 3. Reload from `chrome://extensions` after pulling updates so the displayed version matches `extension/manifest.json`.
 
