@@ -12,6 +12,9 @@ The current Chrome extension permissions support:
 
 - Monash Moodle pages under `https://learning.monash.edu/`
 - Ed pages under `https://edstem.org/`
+- Ed attachment storage under `https://*.edusercontent.com/`
+- Moodle signed `.docx` downloads under `https://d25zr1xy094zys.cloudfront.net/`
+- Gmail under `https://mail.google.com/`
 - Monash Malaysia Attendance under `https://attendance.monash.edu.my/`
 
 Reminder times run according to the computer's current system timezone.

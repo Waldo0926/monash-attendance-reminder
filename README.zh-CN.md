@@ -64,9 +64,9 @@ Gmail ──► Ed Discussion ──► Moodle（查码 + 内存解压 .docx / �
 
 适合在商店过审前体验最新构建（注意不要在同一 Profile 同时保留商店版和本地版，以免重复提醒）：
 
-1. 下载 [monash-attendance-helper.zip](https://docs.sxwen.com/downloads/monash-attendance-helper.zip)（或下载/克隆本仓库）并解压。
-2. 打开 `chrome://extensions`，打开右上角 **开发者模式**，点击 **加载已解压的扩展程序** 并选择解压目录内的 **`extension`** 子文件夹。
-3. 后续拉取更新后，在 `chrome://extensions` 点击重新加载，确保版本号与 `extension/manifest.json` 一致。
+1. 下载 [monash-attendance-helper.zip](https://docs.sxwen.com/downloads/monash-attendance-helper.zip) 并解压（或下载/克隆本仓库）。
+2. 打开 `chrome://extensions`，打开右上角 **开发者模式**，点击 **加载已解压的扩展程序**：如果下载的是预打包的 zip，直接选择解压后的文件夹即可（根目录即为 `manifest.json`）；如果是克隆或下载本仓库源码，则选择其中的 **`extension`** 子文件夹。
+3. 后续更新后，在 `chrome://extensions` 点击重新加载，确保版本号与 `manifest.json` 一致。
 
 ## 日常使用与学期记录导出
 

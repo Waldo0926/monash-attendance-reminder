@@ -1,6 +1,6 @@
 # Privacy Policy – Monash Attendance Helper
 
-_Last updated: 4 October 2026_
+_Last updated: 26 December 2026_
 
 Monash Attendance Helper is an unofficial Chrome extension for Monash University Malaysia students. It is not affiliated with, endorsed by, or sponsored by Monash University or Google.
 
@@ -18,6 +18,7 @@ While you are signed in to your own accounts, the extension opens pages in backg
 | Gmail (`mail.google.com`) | Search results and the text and images of messages that match an "attendance" search for your enrolled units |
 | Moodle (`learning.monash.edu`) | Your unit pages, week sections, and any Word (.docx) file named like an attendance code |
 | Ed (`edstem.org`) | Discussion threads whose titles look like attendance-code posts |
+| Ed attachment storage (`https://*.edusercontent.com/*`) | Attendance code images or attachments embedded in Ed discussion posts |
 | Moodle file storage (`d25zr1xy094zys.cloudfront.net`) | The signed download link Moodle redirects an attendance .docx file to |
 
 Images (for example a screenshot of a code table pasted into an email, an Ed post, or a Word file) are read with a text-recognition engine (Tesseract) that is bundled inside the extension and runs entirely on your device. No image or text is uploaded for recognition.
@@ -54,7 +55,7 @@ Questions or requests: open an issue at https://github.com/Waldo0926/monash-atte
 
 # 隐私政策 – Monash Attendance Helper
 
-_最后更新：2026 年 10 月 4 日_
+_最后更新：2026 年 12 月 26 日_
 
 Monash Attendance Helper 是给莫纳什大学马来西亚校区学生用的非官方 Chrome 扩展，与莫纳什大学和 Google 没有任何隶属、认可或赞助关系。
 
@@ -72,6 +73,7 @@ Monash Attendance Helper 是给莫纳什大学马来西亚校区学生用的非�
 | Gmail（`mail.google.com`） | 对你所选课程搜索 "attendance" 得到的结果，以及匹配邮件的文字和图片 |
 | Moodle（`learning.monash.edu`） | 你的课程页面、每周版块，以及名字像签到码的 Word（.docx）文件 |
 | Ed（`edstem.org`） | 标题看起来像签到码的讨论帖 |
+| Ed 附件存储（`https://*.edusercontent.com/*`） | Ed 讨论帖中嵌入的签到码图片或附件 |
 | Moodle 文件存储（`d25zr1xy094zys.cloudfront.net`） | Moodle 把签到码 .docx 文件重定向到的带签名下载链接 |
 
 图片（例如邮件、Ed 帖子或 Word 文件里贴的签到码表格截图）由打包在扩展里的文字识别引擎（Tesseract）识别，完全在你的设备上运行，不会上传任何图片或文字去识别。
