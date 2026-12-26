@@ -1,5 +1,8 @@
 # Changelog
 
+## Docs update (2026-12-20)
+Updated documentation and extension zip download links from `docs.secureview.tech` to `docs.sxwen.com` across `README.md`, `README.zh-CN.md`, and `store/LISTING.md` (PR #10).
+
 ## Docs update (2026-12-14)
 Consolidated `README.md` and `README.zh-CN.md` from 16 overlapping headings into 8 aligned sections (preserving screenshots, CloudFront/OCR limitations, development commands, and usage restrictions) while linking to `docs.secureview.tech/attendance/`.
 

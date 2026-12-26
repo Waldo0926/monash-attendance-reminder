@@ -1,5 +1,8 @@
 # 更新日志
 
+## 文档更新（2026-12-20）
+将 `README.md`、`README.zh-CN.md` 和 `store/LISTING.md` 中的文档与扩展 zip 下载链接统一由 `docs.secureview.tech` 更新为 `docs.sxwen.com`（PR #10）。
+
 ## 文档整理（2026-12-14）
 将 `README.md` 与 `README.zh-CN.md` 从 16 个重叠章节合并整理为 8 个中英文严格对齐的核心章节（保留全部截图、CloudFront/OCR 限制说明、本地测试命令与非自动签到许可约定），并将重复的操作细节统一指向 `docs.secureview.tech/zh-cn/attendance/`。
 

@@ -64,9 +64,9 @@ Step-by-step screenshots live at [docs.sxwen.com/attendance](https://docs.sxwen.
 
 Use this to test pre-release changes without keeping both copies installed in one profile:
 
-1. Download [monash-attendance-helper.zip](https://docs.sxwen.com/downloads/monash-attendance-helper.zip) (or download/clone this repository) and unzip it.
-2. Open `chrome://extensions`, enable **Developer mode**, click **Load unpacked**, and select the **`extension`** subfolder inside the extracted directory.
-3. Reload from `chrome://extensions` after pulling updates so the displayed version matches `extension/manifest.json`.
+1. Download [monash-attendance-helper.zip](https://docs.sxwen.com/downloads/monash-attendance-helper.zip) and unzip it (or download/clone this repository).
+2. Open `chrome://extensions`, enable **Developer mode**, click **Load unpacked**, and select the extracted folder directly (the prebuilt zip has `manifest.json` at its root; if you cloned this repository instead, select its **`extension`** subfolder).
+3. Reload from `chrome://extensions` after updating so the displayed version matches `manifest.json`.
 
 ## Daily use and semester export
 
